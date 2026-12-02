@@ -34,7 +34,7 @@ $decoracionAprobada = $_SESSION['decoracion'] ?? 'árbol';
         <a href='panel_navidad.php?decoracion=luces'>Luces</a>
         <a href='panel_navidad.php?decoracion=estrella'>Estrella</a>
     </p>
-
+    <
     <a href='logout.php'>Logout</a>
 
 </body>
